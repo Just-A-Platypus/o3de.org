@@ -93,6 +93,15 @@ On Windows, if you have multiple versions of Visual Studio installed, Project Ma
 On Windows, if you have multiple versions of Visual Studio installed, Project Manager will build with the highest version detected. To specify the version of Visual Studio, use the CMake environment variable `CMAKE_GENERATOR_PLATFORM` with a [value from the CMake generator list](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html#visual-studio-generators).
     {{< /note >}}
 
+    {{< note >}}
+On Linux with wayland, if you using pre-build and building project fails check if these additional dependencies are installed `libwayland-dev, libwayland-cursor0, libwayland-bin`.
+You can download and install these packages through `apt`.
+
+    ```shell
+    sudo apt install libwayland-dev libwayland-cursor0 libwayland-bin
+    ```
+    {{< /note >}}
+
 1. To open your built project in the Editor, move your pointer inside your project's icon box and choose **Open Editor**.
 
 For more information about project configuration and building, refer to the [Project Configuration](/docs/user-guide/project-config) and [Build](/docs/user-guide/build) sections of the User Guide.

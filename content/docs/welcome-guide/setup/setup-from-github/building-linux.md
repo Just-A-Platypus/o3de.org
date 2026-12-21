@@ -14,6 +14,21 @@ The following instructions assume that you have:
 * Met all hardware and software requirements listed in [O3DE System Requirements](/docs/welcome-guide/requirements).
 * Configured the required Linux software as described in the [Linux software configuration](/docs/welcome-guide/requirements/#linux) section of the system requirements topic.
 
+* Additional dependencies for building O3DE from source (Wayland):
+
+    {{< note >}}These packages are only required if you are using Wayland. You can skip this step if your system uses X11.{{< note >}}
+
+    *   libwayland-dev
+    *   libwayland-cursor0
+    *   wayland-protocols
+    *   libwayland-bin
+
+    You can download and install these packages through `apt`.
+    ```shell
+    sudo apt install libwayland-dev libwayland-cursor0 wayland-protocols libwayland-bin
+    ```
+
+
 ## Build the engine
 
 When building the engine from source, you have a few configuration options, based on the focus and needs of your development work:
